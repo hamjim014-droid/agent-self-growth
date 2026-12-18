@@ -1,0 +1,5 @@
+name: "agent-self-growth"
+title: "Agent 自我养成计划"
+description: "助手每天自主去社区学新 Skills/MCP/工作流，打分筛选每日最多推5项，用户拍板后安装验证，每周复盘清理。"
+category: "Productivity"
+include_in_prompt: true
